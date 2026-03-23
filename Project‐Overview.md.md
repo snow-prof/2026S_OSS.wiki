@@ -32,4 +32,4 @@ OSS Markdown Demo Project
 
 ## 시스템 구조
 
-![Architecture Diagram](../images/diagram.png)
+![Architecture Diagram](../diagram.png)
