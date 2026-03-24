@@ -32,4 +32,4 @@ OSS Markdown Demo Project
 
 ## 시스템 구조
 
-![Architecture Diagram](https://github.com/snow-prof/2026S_OSS/blob/main/diagram.png)
+![Architecture Diagram](diagram.png)
